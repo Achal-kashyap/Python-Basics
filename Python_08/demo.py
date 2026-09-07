@@ -1,40 +1,52 @@
-# indian=input("Are you indian? Yes/Not")
-# if indian=="Yes":
-#     age=input("Enter your age:")
-#     if age>=18:
-# #         print("allowed for vote")
-# branch=input("Enter your class:")
-
-  
-# if branch=="10th":
-#     marks = int(input("Enter your marks: "))
-#     if marks >= 90:
-#        print("Grade A")
-
-#     if marks >= 80 and marks < 90:
-#        print("Grade B")
-
-#     if marks >= 70 and marks < 80:
-#        print("Grade C")
-
-#     if marks >= 60 and marks < 70:
-#        print("Grade D")
-#     if marks <60 and marks>33:
-#        print("Pass")
-#     else:
-#        print("Fail hai tu nalle")
-
-
-
-
-indian=input("Are you indian? yes/no:")
-if indian=="yes":
-    age=int(input("Enter your age:"))
-    if age>=18:
-       print("You are adult now")
-                                                                                                                                                                  
-    else:
-       print("sorry! you are less than 18.")
+#task 1
+a=int(input("Enter a number: "))
+if a>10:
+    print("greater then 10")
+#task 2
+a=int(input("Enter age: "))
+if a>18:
+    print("Adult")
+#task 3
+a=int(input("Enter a number : "))
+if a>0:
+    print("positive")
+#task 4
+marks=int(input("enter a number :"))
+if marks>=40:
+    print("pass")
+#task 5
+a=int(input("Enter a number : "))
+if a==0:
+    print(0)
+#task 6
+a=int(input("Enter a number : "))
+if a>0:
+    print("Positive")
 else:
-   print("sorry you are not indian")
-    
+    print("not positive")
+#task 7
+age=int(input("Enter a number : "))
+if age>=18:
+    print("Adult")
+else:
+    print("minor")
+#task 8
+numbers=int(input("Enter a number"))
+if numbers%2==0:
+    print("Even")
+else:
+    print("Odd")
+#task 9
+marks=int(input("Enter marks : "))
+if marks>=40:
+    print("pass")
+else:
+    print("fail")
+#task 10   
+a=int(input("Enter a number : "))
+b=int(input("Enter a number : "))
+if a>b:
+    print(f"{a} is greater")
+else:
+    print(f"{b} is greater")
+#task 11
