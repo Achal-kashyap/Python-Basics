@@ -224,3 +224,10 @@ def missingNumber(arr):
     miss = total - t_m
     return miss
 print(missingNumber([2, 3, 1, 5]))
+
+
+def majorityElement(arr):
+    c=0
+    n=len(arr)//2
+    for i in range(len(arr)):
+        
