@@ -82,18 +82,6 @@
 # print(count([7,7,5,2,1,3,6]))
 
 
-# def second_largest(arr):
-#     l=0
-#     s_l=0
-#     for i in range(len(arr)):
-#         if arr[i]>l:
-#             s_l=l
-#             l=arr[i]
-#         elif arr[i]>s_l and arr[i]<l:
-#             s_l=arr[i]
-#     return s_l
-
-# print(second_largest([74,51,23,66,89,45]))
 
 # def check_balance(balance):
 #     print("Current Balance: ₹", balance)
@@ -146,30 +134,93 @@
 #             print("Invalid choice")
 # main() 
 
-a=10
-b=20
-c=40
-def add(a,b):
-    c=a+b
-    return c
-def sub(a,b):
-    return a-b
+# a=10
+# b=20
+# c=40
+# def add(a,b):
+#     c=a+b
+#     return c
+# def sub(a,b):
+#     return a-b
 
-print(sub(add(a,b),c))
+# print(sub(add(a,b),c))
 
-def cal(a, b):
-    total = a + b
-    diff = a - b
-    return total, diff
+# def cal(a, b):
+#     total = a + b
+#     diff = a - b
+#     return total, diff
 
-answer = cal(10, 4)
-print(answer)
+# answer = cal(10, 4)
+# print(answer)
 
-def cal(a, b):
-    total = a + b
-    diff = a - b
-    return total, diff
+# def cal(a, b):
+#     total = a + b
+#     diff = a - b
+#     return total, diff
 
-total, diff = cal(10, 4)
-print(total, diff)
+# total, diff = cal(10, 4)
+# print(total, diff)
 
+# def firstunique(arr):
+#     for i in range(len(arr)):
+#         unique = True
+#         for j in range(len(arr)):
+#             if i != j and arr[i]==arr[j]:
+#                 unique = False
+#                 break
+#         if unique:
+#             return arr[i]
+#     return
+# print(firstunique([4, 5, 1,2, 1, 4, 5]))
+
+# arr = [12, 35, 1, 35, 20, 25]
+
+# def second_largest(arr):
+#     l=0
+#     s_l=0
+#     u=0
+#     for i in range(len(arr)):
+#         count=0
+#         for j in range(len(arr)):
+#             if arr[i]>l:
+#                 s_l=l
+#                 l=arr[i]
+#             elif arr[i]>s_l and arr[i]<l:
+#                 s_l=arr[i]
+#     return s_l
+# print(second_largest([12, 35, 1, 35, 20, 25, 25]))
+# def s_u(arr1):
+#     u=0
+#     for  i in range(len(arr1)):
+#         c=0
+#         for j in range(len(arr1)):
+#             if arr1[i]==arr1[j]:
+#                 c+=1
+#         if c==1:
+#             u+=1
+#     return u
+# print(s_u([12, 35, 1, 35, 20, 25]))
+# def c(b):
+#     b+=1
+#     if(b==7):
+#         return b
+#     c(b)
+# print(c(1))
+
+# def moveZeros(arr):
+#     for i in range(len(arr)):
+#         if arr[i]==0:
+#             arr.remove(0)
+#             arr.append(0)
+#     return arr
+# print(moveZeros([0, 0, 1, 2, 0, 3]))
+
+def missingNumber(arr):
+    n = len(arr) + 1
+    total = n * (n + 1) // 2
+    t_m = 0
+    for j in range(len(arr)):
+        t_m += arr[j]
+    miss = total - t_m
+    return miss
+print(missingNumber([2, 3, 1, 5]))
