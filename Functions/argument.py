@@ -76,7 +76,6 @@ smaller, larger = get_min_max(15, 8)
 print(smaller, larger)
 
 
-# ---------- Intermediate ----------
 
 # 11
 def calculate(a, b):

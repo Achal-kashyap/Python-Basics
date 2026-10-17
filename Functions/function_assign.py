@@ -94,7 +94,6 @@ show_pattern()
 show_pattern()
 
 
-# ---------- Intermediate ----------
 
 # 11
 def show_header():
@@ -114,7 +113,7 @@ show_footer()
 
 # 12
 def show_separator():
-    print("====================")
+    print("-")
 
 print("Section 1: Introduction")
 show_separator()
@@ -180,10 +179,10 @@ print("4. Divide")
 
 # 18
 def receipt_start():
-    print("----- Welcome to Fresh Mart -----")
+    print("Welcome to Fresh Mart")
 
 def receipt_end():
-    print("----- Thank you, visit again! -----")
+    print("Thank you, visit again!")
 
 receipt_start()
 print("Milk      Rs. 30")
@@ -204,7 +203,7 @@ print_box()
 
 # 20
 def show_title():
-    print("===== Library System =====")
+    print("Library System")
 
 def show_menu():
     print("1. Issue Book")
