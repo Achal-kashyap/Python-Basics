@@ -711,3 +711,115 @@
 # count=0
 # for ch in words:
 #     print(ch)
+
+
+# s =input("enter a string")
+# count = 1
+# result = ""
+
+# for i in range(1,len(s)):
+#     if s[i] == s[i-1]:
+#         count += 1
+#     else:
+#         result += s[i-1] + str(count)
+#         count= 1
+# result += s[-1] + str(count)
+# print(result)
+
+
+s = "a2b3c2"
+result = ""
+
+for i in range(0, len(s), 2):
+    ch = s[i]
+    count = int(s[i + 1])
+    result+=ch*count
+print(result)
+
+
+# s = input("Enter a string: ")
+# result = ""
+# for i in range(len(s)):
+#     if s[i] not in result:
+#         count = 0
+#         for j in range(len(s)):
+#             if s[i] == s[j]:
+#                 count += 1
+#         result += s[i] + str(count)
+# print(result)
+
+# s = "19420"
+# target = "420"
+# found = False
+# for i in range(len(s)):
+#     count = 0
+#     for j in range(len(target)):
+#         if i + j < len(s) and s[i + j] == target[j]:
+#             count += 1
+#         else:
+#             break
+#     if count == len(target):
+#         found = True
+#         break
+# if found:
+#     print("Found")
+# else:
+#     print("Not Found")
+
+
+# def is_palindrome(s):
+#     found = True
+#     for i in range(len(s) // 2):
+#         if s[i]!=s[len(s)-1-i]:
+#             found=False
+#             break
+#     return found
+# s = input("enter a str")
+# if is_palindrome(s):
+#     print("Palindrome")
+# else:
+#     print("Not Palindrome")
+# text = "97345420"
+# target = "420"
+# found = False
+# for i in range(len(text) - len(target) + 1):
+#     if text[i:i + len(target)] == target:
+#         found = True
+#         break
+# if found:
+#     print("Caught")
+# else:
+#     print("Escaped")
+
+# s=input("enter a string")
+# r=""
+# for i in s:
+#     r=i+r
+# print(r)
+
+# s=input("enter a string")
+# r=""
+# for i in s:
+#     r=i+r
+# if s==r:
+#     print("yes")
+# else:
+#     print("no")
+
+# s = input("enter a string")
+# vowels = "aeiou"
+# count = 0
+# for i in range(len(s)):
+#     for j in range(len(vowels)):
+#         if s[i] == vowels[j]:
+#             count += 1
+#             break 
+# print(count)
+
+
+s = input()
+count = 0
+for i in range(len(s)):
+    if s[i] >= '0' and s[i] <= '9':
+        count += 1
+print(count)
