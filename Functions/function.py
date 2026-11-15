@@ -215,19 +215,103 @@
 #     return arr
 # print(moveZeros([0, 0, 1, 2, 0, 3]))
 
-def missingNumber(arr):
-    n = len(arr) + 1
-    total = n * (n + 1) // 2
-    t_m = 0
-    for j in range(len(arr)):
-        t_m += arr[j]
-    miss = total - t_m
-    return miss
-print(missingNumber([2, 3, 1, 5]))
+# def missingNumber(arr):
+#     n = len(arr) + 1
+#     total = n * (n + 1) // 2
+#     t_m = 0
+#     for j in range(len(arr)):
+#         t_m += arr[j]
+#     miss = total - t_m
+#     return miss
+# print(missingNumber([2, 3, 1, 5]))
 
 
-def majorityElement(arr):
-    c=0
-    n=len(arr)//2
-    for i in range(len(arr)):
-        
+# def majorityElement(arr):
+#     c=0
+#     n=len(arr)//2
+#     for i in range(len(arr)):
+         
+
+# def count(a):
+#     a=a+1
+#     if(a==1110):
+#         return a
+#     return count(a)
+# print(count(4))
+
+# n = 5
+# fact = 1
+# for i in range(1, n + 1):
+#     fact = fact * i
+# print(fact)
+
+# def factorial(n):
+#     if n==0 or n==1:
+#         return 1
+#     return n*factorial(n - 1)
+# print(factorial(5))
+
+# def addd(*,a,b):
+#     return a+b
+# print(addd(a=8,b=3))                           
+
+# c=0 
+# for i in range(1,3):
+#     c+=1
+# print(c)
+# def calculate(a, b, /, operation="add"):
+#     if operation == "add":
+#         return a + b
+#     if operation == "multiply":
+#         return a * b
+#     return None
+
+# print(calculate(3, 4))                 # 7
+# print(calculate(3, 4, operation="multiply"))  # 12 
+
+# def book_ticket(source, destination, /, *, passenger, seat="regular"):
+#     print(source, "to", destination)
+#     print("Passenger:", passenger)
+#     print("Seat:", seat)
+
+# book_ticket("Pune", "Mumbai", passenger="Asha", seat="window")
+# book_ticket("Pune", "Mumbai", passenger="Asha")
+
+# def add(*args):
+#     t=0
+#     for i in args:
+#         t*=i
+#     return t
+# print(add(1,3,4,5))
+
+# def add(a,b,*args):
+#     print(type(args))
+#     print(a,b)
+#     print(args)
+# print(add(1,3,4,5))
+ 
+def add(a,b,c):
+    print(a+b+c)
+num={'a':1,'b':3,'c':4}
+add(**num)
+
+
+# s = input("Enter a string: ")
+# for i in range(len(s)):
+#     if s.index(s[i]) == i:
+#         print(s[i], "=", s.count(s[i]))
+
+
+s = input("Enter a string: ")
+for i in range(len(s)): 
+    c = 0
+    for j in range(len(s)):
+        if s[i] == s[j]:
+            c += 1
+    repeat = False
+    for k in range(i):
+        if s[i] == s[k]:
+            repeat = True
+            break
+    if repeat == False:
+        print(s[i], "=", c)

@@ -165,10 +165,8 @@ student_details(city="Surat", name="Priya", age=20)
 # 20
 def bill(item, quantity=1, price=100):
     return f"{item}: Rs. {quantity * price}"
-
 print(bill("Pen"))
 print(bill("Notebook", 3, 40))
 print(bill("Bag", price=500))
 print(bill(item="Pencil", quantity=10, price=5))
-
 
