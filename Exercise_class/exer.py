@@ -34,15 +34,35 @@
 
 # life of age is just inside the function after that the value 20 assign to the new variable data
 
-def make_counter():
-    count=0
-    def increment():
-        nonlocal count
-        count+=1 
-        return count
-    return increment
-counter=make_counter()
-print(counter())
-print(make_counter()())
-print(counter())
-print(make_counter())
+# def make_counter():
+#     count=0
+#     def increment():
+#         nonlocal count
+#         count+=1 
+#         return count
+#     return increment
+# counter=make_counter()
+# print(counter())
+# print(make_counter()())
+# print(counter())
+# print(make_counter())
+
+def function(n):
+    if n=="":
+        return ""
+    if n[0]==n[-1]:
+        print("palindrone")
+    else:
+        print("not a palindrone")
+    return function(n[1:len(n)-2])
+print(function("asdfghjkl"))
+
+# count = 0
+# def function(n,count):
+#     if n == count:
+#         return
+#     count += 1
+#     print(count)
+#     function(n,count)
+# function(5,count)
+
