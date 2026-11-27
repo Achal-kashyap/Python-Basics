@@ -8,7 +8,6 @@
 def function(word,ch):
     if len(word)==0:
         return 0
-    count=0
     if ch==word[0]:
         return 1+ function(word[1:],ch)
     return function(word[1:],ch)
