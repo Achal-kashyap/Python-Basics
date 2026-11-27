@@ -47,15 +47,15 @@
 # print(counter())
 # print(make_counter())
 
-def function(n):
-    if n=="":
-        return ""
-    if n[0]==n[-1]:
-        print("palindrone")
-    else:
-        print("not a palindrone")
-    return function(n[1:len(n)-2])
-print(function("asdfghjkl"))
+# def function(n):
+#     if n=="":
+#         return ""
+#     if n[0]==n[-1]:
+#         print("palindrone")
+#     else:
+#         print("not a palindrone")
+#     return function(n[1:len(n)-2])
+# print(function("asdfghjkl"))
 
 # count = 0
 # def function(n,count):
@@ -66,3 +66,8 @@ print(function("asdfghjkl"))
 #     function(n,count)
 # function(5,count)
 
+check = lambda a: "positive" if a>0 else "negative" if a<0 else "zero"
+print(check(0))
+
+add= lambda a,b: a+b
+print(add(4,5))
