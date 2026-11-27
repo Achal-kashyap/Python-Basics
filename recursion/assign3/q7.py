@@ -5,3 +5,10 @@
 # Input: mississippi, s
 # Output: miippi
 
+def function(str,ch):
+    if str=="":
+        return ""
+    if str[0]==ch:
+        return function(str[1:],ch)
+    return  str[0] + function(str[1:],ch)
+print(function("mississippi","s"))
