@@ -13,3 +13,4 @@ def found(num):
         return num
     return found(num//10)
 print(found(5887))
+
