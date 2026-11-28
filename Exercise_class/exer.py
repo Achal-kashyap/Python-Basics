@@ -66,8 +66,20 @@
 #     function(n,count)
 # function(5,count)
 
-check = lambda a: "positive" if a>0 else "negative" if a<0 else "zero"
-print(check(0))
+# check = lambda a: "positive" if a>0 else "negative" if a<0 else "zero"
+# print(check(0))
 
-add= lambda a,b: a+b
-print(add(4,5))
+# add= lambda a,b: a+b
+# print(add(4,5))
+
+
+words = ["apple", "kiwi", "banana", "fig"]
+result = sorted(words, key=lambda word: len(word))
+print(result)
+
+
+
+words = ["apple", "kiwi", "banana", "fig"]
+result = sorted(words,key=lambda word: len(word),reverse=True)
+print(result)
+
