@@ -92,5 +92,26 @@
 # print("".join(result))
 
 
-mul= lambda a,b:a*b
-print(mul(4,5))
+# mul= lambda a,b:a*b
+# print(mul(4,5))
+
+# import math
+
+# print(math.sqrt(25))
+# print(math.factorial(5))
+# print(math.pi)
+# import random
+# list=["jerry","tom", "darshit"]
+# print(random.choice(list))
+# import datetime
+# current_time = datetime.datetime.now()
+# print(current_time)
+
+# import datetime
+# today = datetime.datetime.now()
+# print(today.month)
+
+
+import calendar
+
+print(calendar.month(2026, 11))
