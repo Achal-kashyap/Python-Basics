@@ -3,4 +3,4 @@ def greet():
 
 def next():
     print("hii")
-    print("meoowww")
+    # print("meoowww")
