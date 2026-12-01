@@ -112,5 +112,22 @@
 # print(today.month)
 
 
-import calendar
-print(calendar.month(2026, 11))
+# import calendar
+# print(calendar.month(2026, 11))
+
+numbers = [10, 20, 30, 40]
+# numbers.append(50)
+# print(numbers)
+# numbers.insert(0,5)
+# print(numbers)
+# numbers.remove(10)
+# print(numbers)
+# l=numbers.pop()
+# print(numbers)
+# print(l)
+# numbers.extend([50,60])
+# print(numbers)
+# del numbers[1:3]
+# print(numbers)
+numbers.clear()
+print(numbers) 
