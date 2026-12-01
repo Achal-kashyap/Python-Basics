@@ -138,7 +138,4 @@ print(numbers)
 numbers.sort()
 print(numbers)
 print(numbers.index(10))
-print(numbers.reverse)
 
-str="achal"
-print(str[-4:])
