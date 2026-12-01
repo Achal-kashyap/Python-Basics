@@ -138,4 +138,3 @@ print(numbers)
 numbers.sort()
 print(numbers)
 print(numbers.index(10))
-
