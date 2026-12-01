@@ -131,10 +131,20 @@ numbers = [10, 40, 30, 40]
 # print(numbers)
 # numbers.clear()
 # print(numbers) 
-numbers.reverse()
-print(numbers)
-print(numbers.count(40))
-print(numbers)
-numbers.sort()
-print(numbers)
-print(numbers.index(10))
+# numbers.reverse()
+# print(numbers)
+# print(numbers.count(40))
+# print(numbers)
+# numbers.sort()
+# print(numbers)
+# print(numbers.index(10))
+
+# print(40 in numbers)
+# print(10 not in numbers)
+# print(len(numbers))
+
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
