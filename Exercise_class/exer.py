@@ -115,7 +115,7 @@
 # import calendar
 # print(calendar.month(2026, 11))
 
-numbers = [10, 20, 30, 40]
+numbers = [10, 40, 30, 40]
 # numbers.append(50)
 # print(numbers)
 # numbers.insert(0,5)
@@ -129,5 +129,16 @@ numbers = [10, 20, 30, 40]
 # print(numbers)
 # del numbers[1:3]
 # print(numbers)
-numbers.clear()
-print(numbers) 
+# numbers.clear()
+# print(numbers) 
+numbers.reverse()
+print(numbers)
+print(numbers.count(40))
+print(numbers)
+numbers.sort()
+print(numbers)
+print(numbers.index(10))
+print(numbers.reverse)
+
+str="achal"
+print(str[-4:])
