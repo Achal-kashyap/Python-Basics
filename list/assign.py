@@ -23,7 +23,6 @@ for i in numbers:
 # Q4. append(), insert(), extend()
 
 numbers = [10, 20, 30]
-
 numbers.append(40)
 numbers.insert(1, 15)
 print("Insert:", numbers)
@@ -85,3 +84,60 @@ matrix = [
     [70, 80, 90]
 ]
 print(matrix[1][1])
+
+
+
+
+
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+for i in range(3):
+    for j in range(3):
+        print(matrix[i][j], end=" ")
+    print()
+
+
+
+# Q2. Create a 2 × 2 matrix and calculate the sum of all its elements.
+matrix = [
+    [1, 2],
+    [3, 4]
+]
+
+total = 0
+
+for i in range(2):
+    for j in range(2):
+        total = total + matrix[i][j]
+
+print("Sum of all elements:", total)
+
+
+# Q3. Create two 2 × 2 matrices and add them using nested loops.
+a = [
+    [1, 2],
+    [3, 4]
+]
+
+b = [
+    [5, 6],
+    [7, 8]
+]
+
+result = [
+    [0, 0],
+    [0, 0]
+]
+
+for i in range(2):
+    for j in range(2):
+        result[i][j] = a[i][j] + b[i][j]
+print("Addition of two matrices:")
+for i in range(2):
+    for j in range(2):
+        print(result[i][j], end=" ")
+    print()
