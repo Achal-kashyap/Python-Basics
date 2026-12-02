@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROBOparts — Digital Robotics Engineering Lab</title>
+  <meta name="description" content="Explore precision robotics components, wire virtual circuits, assemble pseudo-3D robots, and master embedded engineering in the ROBOparts digital lab." />
+  <meta property="og:title" content="ROBOparts — Digital Robotics Engineering Lab" />
+  <meta property="og:description" content="Explore precision robotics components, wire virtual circuits, assemble pseudo-3D robots, and master embedded engineering in the ROBOparts digital lab." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark">ROBO<span>parts</span></a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="components.html" class="nav-link">Components</a>
+        <a href="circuit-lab.html" class="nav-link">Circuit Lab</a>
+        <a href="robot-builder.html" class="nav-link">Robot Builder</a>
+        <a href="learn.html" class="nav-link">Learn</a>
+        <a href="community.html" class="nav-link">Community</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="circuit-lab.html" class="btn btn-primary header-cta">Open Circuit Lab</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNavDrawer" class="mobile-nav-drawer" aria-hidden="true">
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+      <a href="dashboard.html" class="mobile-nav-link">Dashboard</a>
+      <a href="components.html" class="mobile-nav-link">Components</a>
+      <a href="circuit-lab.html" class="mobile-nav-link">Circuit Lab</a>
+      <a href="robot-builder.html" class="mobile-nav-link">Robot Builder</a>
+      <a href="learn.html" class="mobile-nav-link">Learn</a>
+      <a href="community.html" class="mobile-nav-link">Community</a>
+      <a href="circuit-lab.html" class="btn btn-primary mobile-drawer-cta">Open Circuit Lab</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="blueprint-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker">Digital Robotics Laboratory &amp; Hardware Workspace</p>
+          <h1 class="hero-headline">BUILD. CONNECT. INNOVATE.</h1>
+          <p class="hero-description">
+            ROBOparts brings component sourcing, interactive breadboard circuit wiring, pseudo-3D mechanical assembly, and structured embedded engineering tutorials into one unified laboratory built for students and hardware builders.
+          </p>
+          <div class="hero-cta-group">
+            <a href="components.html" class="btn btn-primary">Explore Components</a>
+            <a href="circuit-lab.html" class="btn btn-secondary">Enter Robotics Lab</a>
+          </div>
+          <div class="hero-spec-strip">
+            <span>ATmega328P &amp; ESP32 Ready</span>
+            <span aria-hidden="true">·</span>
+            <span>Interactive Breadboard Wiring</span>
+            <span aria-hidden="true">·</span>
+            <span>Browser-Saved Prototypes</span>
+          </div>
+        </div>
+
+        <div class="hero-visual-column">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-robotics-lab.jpg"
+              alt="ROBOparts laboratory workbench with articulated robotic arm, oscilloscope, and microcontroller board"
+              class="hero-image"
+              referrerpolicy="no-referrer"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback hero-fallback" style="display: none;">
+              <svg viewBox="0 0 120 80" width="96" height="64" fill="none" stroke="#00E5FF" stroke-width="1.5">
+                <rect x="16" y="16" width="88" height="48" rx="4" />
+                <circle cx="42" cy="40" r="10" stroke="#9B5CFF" />
+                <path d="M62 28h28M62 40h22M62 52h28" stroke="#FF9F43" />
+              </svg>
+              <span>ROBOparts Engineering Workbench</span>
+            </div>
+            <div class="hero-scrim" aria-hidden="true"></div>
+            <div class="hero-image-caption">
+              <span class="caption-title">Workspace Stage 01</span>
+              <span class="caption-sub">4-DOF Manipulator · ATmega328P Controller · Oscilloscope Bench</span>
+            </div>
+          </div>
+
+          <!-- Floating Robotics Component Visuals -->
+          <div class="floating-components-row" aria-label="Featured Hardware Quick Preview">
+            <button type="button" class="floating-comp-card float-delay-1" data-part="Arduino UNO R3 · 14 Digital I/O · 6 Analog · 16 MHz">
+              <span class="comp-code">MCU-01</span>
+              <strong class="comp-name">Arduino UNO R3</strong>
+              <span class="comp-meta">ATmega328P · 5V Logic</span>
+            </button>
+            <button type="button" class="floating-comp-card float-delay-2" data-part="HC-SR04 Ultrasonic · 2cm to 400cm Range · 40 kHz">
+              <span class="comp-code">SNS-04</span>
+              <strong class="comp-name">HC-SR04 Sensor</strong>
+              <span class="comp-meta">Trig / Echo · 15° Cone</span>
+            </button>
+            <button type="button" class="floating-comp-card float-delay-3" data-part="SG90 Micro Servo · 1.8 kg·cm Torque · 50Hz PWM">
+              <span class="comp-code">ACT-09</span>
+              <strong class="comp-name">SG90 Servo</strong>
+              <span class="comp-meta">0–180° · 4.8V–6V</span>
+            </button>
+            <button type="button" class="floating-comp-card float-delay-4" data-part="L298N Dual H-Bridge · 2A Peak/Ch · 5V–35V Drive">
+              <span class="comp-code">DRV-02</span>
+              <strong class="comp-name">L298N Driver</strong>
+              <span class="comp-meta">Dual DC / Stepper</span>
+            </button>
+          </div>
+          <div id="floatingInspector" class="floating-inspector" aria-live="polite">
+            Click any hardware tile above to inspect its pin architecture, or launch the <a href="circuit-lab.html">Circuit Lab</a>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Statistics Section -->
+    <section class="stats-section" aria-label="Platform Statistics">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-value"><span class="counter" data-target="12480">0</span>+</div>
+          <div class="stat-label">Virtual Circuits Wired</div>
+          <p class="stat-note">Saved across university labs &amp; student workbenches</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value"><span class="counter" data-target="48">0</span></div>
+          <div class="stat-label">Verified Part Specs</div>
+          <p class="stat-note">Complete pinouts, voltage tolerances &amp; torque ratings</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value"><span class="counter" data-target="3850">0</span>+</div>
+          <div class="stat-label">Robot Chassis Assemblies</div>
+          <p class="stat-note">2WD, 4WD, and 4-DOF arm configurations tested</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value"><span class="counter" data-target="18">0</span></div>
+          <div class="stat-label">Guided Engineering Labs</div>
+          <p class="stat-note">From Ohm's Law fundamentals to PID motor control</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Robotics Components -->
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-kicker">Precision Hardware Catalogue</p>
+            <h2 class="section-title">Featured Robotics Components</h2>
+          </div>
+          <a href="components.html" class="text-action-link">Browse all 18 components &rarr;</a>
+        </div>
+
+        <div class="featured-grid">
+          <article class="component-card">
+            <div class="component-media">
+              <img
+                src="assets/images/microcontroller-board.jpg"
+                alt="Arduino UNO R3 ATmega328P development board"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-fallback" style="display: none;"><span>Arduino UNO R3</span></div>
+            </div>
+            <div class="component-body">
+              <div class="meta-line">Microcontrollers · ATmega328P · 5V</div>
+              <h3 class="card-title">Arduino UNO R3</h3>
+              <p class="card-desc">14 digital I/O pins (6 PWM), 6 analog inputs, 32 KB Flash memory, and USB-B serial interface for rapid robotics prototyping.</p>
+              <div class="component-footer">
+                <span class="price-tag">$24.50</span>
+                <div class="card-btn-row">
+                  <a href="components.html?category=Microcontrollers" class="btn btn-ghost btn-sm">Specs</a>
+                  <button type="button" class="btn btn-primary btn-sm quick-cart-btn" data-id="uno-r3" data-name="Arduino UNO R3" data-price="24.50">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <div class="component-media">
+              <img
+                src="assets/images/ultrasonic-sensor.jpg"
+                alt="HC-SR04 Ultrasonic distance sensor and MPU-6050 IMU"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-fallback" style="display: none;"><span>HC-SR04 Ultrasonic</span></div>
+            </div>
+            <div class="component-body">
+              <div class="meta-line">Sensors · 2–400 cm · Trigger/Echo</div>
+              <h3 class="card-title">HC-SR04 Ultrasonic Module</h3>
+              <p class="card-desc">Non-contact 40 kHz acoustic rangefinder offering 3 mm resolution for autonomous obstacle avoidance and mapping.</p>
+              <div class="component-footer">
+                <span class="price-tag">$4.25</span>
+                <div class="card-btn-row">
+                  <a href="components.html?category=Sensors" class="btn btn-ghost btn-sm">Specs</a>
+                  <button type="button" class="btn btn-primary btn-sm quick-cart-btn" data-id="hc-sr04" data-name="HC-SR04 Ultrasonic Module" data-price="4.25">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <div class="component-media">
+              <img
+                src="assets/images/servo-robotic-arm.jpg"
+                alt="High-torque servo actuator arm assembly"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-fallback" style="display: none;"><span>SG90 &amp; MG996R Servos</span></div>
+            </div>
+            <div class="component-body">
+              <div class="meta-line">Motors · PWM 50Hz · 180° Sweep</div>
+              <h3 class="card-title">SG90 Micro Servo Actuator</h3>
+              <p class="card-desc">Lightweight 9g positional servo delivering 1.8 kg·cm stall torque, ideal for pan-tilt sensor turrets and robotic grippers.</p>
+              <div class="component-footer">
+                <span class="price-tag">$3.80</span>
+                <div class="card-btn-row">
+                  <a href="components.html?category=Motors" class="btn btn-ghost btn-sm">Specs</a>
+                  <button type="button" class="btn btn-primary btn-sm quick-cart-btn" data-id="sg90" data-name="SG90 Micro Servo Actuator" data-price="3.80">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card">
+            <div class="component-media svg-diagram-media">
+              <svg viewBox="0 0 280 180" class="hardware-svg" aria-label="L298N Dual H-Bridge Motor Driver Diagram">
+                <rect x="35" y="25" width="210" height="130" rx="8" fill="#0B1220" stroke="#1F2D45" stroke-width="2" />
+                <rect x="88" y="34" width="104" height="44" rx="3" fill="#18253A" stroke="#9B5CFF" stroke-width="1.5" />
+                <path d="M104 34v44M120 34v44M136 34v44M152 34v44M168 34v44" stroke="#2D4163" stroke-width="2" />
+                <rect x="48" y="65" width="26" height="48" rx="3" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF" />
+                <rect x="206" y="65" width="26" height="48" rx="3" fill="#00E5FF" fill-opacity="0.18" stroke="#00E5FF" />
+                <rect x="94" y="120" width="92" height="22" rx="3" fill="#101827" stroke="#FF9F43" />
+                <text x="140" y="103" text-anchor="middle" fill="#F4F7FF" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">L298N H-BRIDGE</text>
+                <text x="140" y="135" text-anchor="middle" fill="#FF9F43" font-family="JetBrains Mono, monospace" font-size="9">IN1 IN2 ENA ENB IN3 IN4</text>
+              </svg>
+            </div>
+            <div class="component-body">
+              <div class="meta-line">Motor Drivers · Dual H-Bridge · 2A/Ch</div>
+              <h3 class="card-title">L298N Dual Motor Driver</h3>
+              <p class="card-desc">High-power dual H-bridge driver capable of independent speed and direction control for two DC motors or one bipolar stepper.</p>
+              <div class="component-footer">
+                <span class="price-tag">$6.90</span>
+                <div class="card-btn-row">
+                  <a href="components.html?category=Motor Drivers" class="btn btn-ghost btn-sm">Specs</a>
+                  <button type="button" class="btn btn-primary btn-sm quick-cart-btn" data-id="l298n" data-name="L298N Dual Motor Driver" data-price="6.90">Add to Cart</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Different Robotics Categories (Asymmetric Bento Layout) -->
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-kicker">Subsystem Architecture</p>
+            <h2 class="section-title">Explore Robotics Categories</h2>
+          </div>
+          <p class="section-subtitle">Select any subsystem category to filter compatible hardware modules and datasheets.</p>
+        </div>
+
+        <div class="bento-categories">
+          <a href="components.html?category=Microcontrollers" class="bento-card bento-wide">
+            <span class="bento-index">01</span>
+            <h3>Microcontrollers</h3>
+            <p>8-bit AVR &amp; dual-core Wi-Fi/BLE compute boards including Arduino UNO R3, Nano, and ESP32 DevKit.</p>
+            <span class="bento-meta">3 Core Boards · 5V &amp; 3.3V Logic</span>
+          </a>
+
+          <a href="components.html?category=Sensors" class="bento-card bento-tall">
+            <span class="bento-index">02</span>
+            <h3>Sensors</h3>
+            <p>Ultrasonic rangefinders, 6-axis MEMS gyroscopes, IR reflectance arrays, and environmental transducers for closed-loop autonomy.</p>
+            <span class="bento-meta">4 Modules · Analog, Digital &amp; I2C</span>
+          </a>
+
+          <a href="components.html?category=Motors" class="bento-card">
+            <span class="bento-index">03</span>
+            <h3>Motors</h3>
+            <p>Positional servos, metal-gear DC motors, and NEMA 17 steppers.</p>
+            <span class="bento-meta">4 Actuators</span>
+          </a>
+
+          <a href="components.html?category=Motor Drivers" class="bento-card">
+            <span class="bento-index">04</span>
+            <h3>Motor Drivers</h3>
+            <p>Dual H-bridge and microstepping power stage modules.</p>
+            <span class="bento-meta">2 Power Stages</span>
+          </a>
+
+          <a href="components.html?category=Displays" class="bento-card">
+            <span class="bento-index">05</span>
+            <h3>Displays</h3>
+            <p>Crisp I2C OLED and 16x2 character telemetry screens.</p>
+            <span class="bento-meta">2 Telemetry Screens</span>
+          </a>
+
+          <a href="components.html?category=Communication Modules" class="bento-card">
+            <span class="bento-index">06</span>
+            <h3>Communication</h3>
+            <p>Bluetooth SPP and 2.4 GHz wireless RF transceivers.</p>
+            <span class="bento-meta">2 RF Modules</span>
+          </a>
+
+          <a href="components.html?category=Power Supply" class="bento-card">
+            <span class="bento-index">07</span>
+            <h3>Power Supply</h3>
+            <p>Li-Ion battery shields and high-efficiency buck regulators.</p>
+            <span class="bento-meta">2 Power Units</span>
+          </a>
+
+          <a href="components.html?category=Accessories" class="bento-card">
+            <span class="bento-index">08</span>
+            <h3>Accessories</h3>
+            <p>830-tie breadboards, jumper harnesses, and mounting brackets.</p>
+            <span class="bento-meta">2 Prototyping Kits</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How ROBOparts Works -->
+    <section class="section workflow-section">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="section-kicker">End-to-End Hardware Pipeline</p>
+          <h2 class="section-title">How ROBOparts Works</h2>
+        </div>
+
+        <div class="workflow-steps">
+          <div class="workflow-step">
+            <div class="step-num">01</div>
+            <h3>Select Verified Parts</h3>
+            <p>Compare pinouts, operating voltages, and stall currents in the Component Store before placing anything on a board.</p>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">02</div>
+            <h3>Wire Virtual Circuits</h3>
+            <p>Arrange Arduino boards, breadboards, resistors, and sensors in the Circuit Lab, draw color-coded wires, and verify signal paths.</p>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">03</div>
+            <h3>Assemble Robot Geometry</h3>
+            <p>Configure chassis decks, drive wheels, sensor turrets, and robotic arms inside the interactive pseudo-3D Robot Builder.</p>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">04</div>
+            <h3>Learn &amp; Publish</h3>
+            <p>Complete guided curriculum modules, verify knowledge with engineering quizzes, and share documented builds in the Community feed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Student Projects -->
+    <section class="section projects-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-kicker">Community Showcase</p>
+            <h2 class="section-title">Featured Student Projects</h2>
+          </div>
+          <a href="community.html" class="text-action-link">Explore community builds &rarr;</a>
+        </div>
+
+        <div class="projects-showcase-grid">
+          <article class="project-feature-card project-feature-primary">
+            <div class="project-feature-img-wrap">
+              <img
+                src="assets/images/autonomous-rover.jpg"
+                alt="Autonomous 4WD obstacle avoidance rover built by student engineering team"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="img-fallback" style="display: none;"><span>Autonomous Rover V2</span></div>
+            </div>
+            <div class="project-feature-content">
+              <div class="meta-line">Autonomous Rovers · Aarav Mehta · IIT Robotics Club</div>
+              <h3>Autonomous Ultrasonic Maze Navigator</h3>
+              <p>A 4-wheel differential-drive rover fusing an Arduino UNO R3, dual L298N drivers, and a servo-swept HC-SR04 turret to map and traverse unknown corridor grids in under 42 seconds.</p>
+              <div class="parts-used-line">Hardware: Arduino UNO R3 · L298N · HC-SR04 · SG90 · 4x N20 DC Motors</div>
+              <a href="community.html" class="btn btn-secondary btn-sm">Inspect Build Notes</a>
+            </div>
+          </article>
+
+          <div class="project-feature-stack">
+            <article class="project-compact-card">
+              <div class="meta-line">Robotic Arms · Elena Rostova · Mechatronics Lab</div>
+              <h3>4-DOF Desktop Pick-and-Place Arm</h3>
+              <p>Precision aluminum manipulator arm driven by MG996R base actuators and an SG90 parallel gripper with inverse kinematics preset angles.</p>
+              <div class="parts-used-line">Hardware: ESP32 DevKit · 3x MG996R · SG90 · 0.96" OLED</div>
+              <a href="robot-builder.html" class="text-action-link">Load in Robot Builder &rarr;</a>
+            </article>
+
+            <article class="project-compact-card">
+              <div class="meta-line">Sensor Rigs · Marcus Chen · Embedded Systems 201</div>
+              <h3>Closed-Loop Self-Balancing Telemetry Cart</h3>
+              <p>Two-wheeled inverted pendulum prototype sampling MPU-6050 tilt angles at 200 Hz and streaming live telemetry over Bluetooth HC-05.</p>
+              <div class="parts-used-line">Hardware: Arduino Nano · MPU-6050 · L298N · HC-05</div>
+              <a href="circuit-lab.html" class="text-action-link">Wire in Circuit Lab &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Robotics Learning Section -->
+    <section class="section learning-section">
+      <div class="container learning-split">
+        <div class="learning-media">
+          <img
+            src="assets/images/learning-workbench.jpg"
+            alt="Student testing breadboard wiring with digital multimeter and laptop"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="img-fallback" style="display: none;"><span>ROBOparts Learning Workbench</span></div>
+        </div>
+
+        <div class="learning-copy">
+          <p class="section-kicker">Structured Curriculum</p>
+          <h2 class="section-title">Master Hardware From First Principles</h2>
+          <p class="section-lead">
+            Skip fragmented forum threads. Our Learning Hub pairs practical schematics and Arduino C++ patterns with interactive checks so you build solid intuition before powering real silicon.
+          </p>
+
+          <ul class="learning-track-list">
+            <li>
+              <span class="track-badge">Beginner · 25 min</span>
+              <div>
+                <strong>Robotics Fundamentals &amp; Circuit Safety</strong>
+                <p>Voltage rails, Ohm's Law current limiting, and breadboard bus topology.</p>
+              </div>
+            </li>
+            <li>
+              <span class="track-badge">Intermediate · 40 min</span>
+              <div>
+                <strong>Sensors, Time-of-Flight &amp; PWM Actuation</strong>
+                <p>HC-SR04 echo timing math, I2C IMU polling, and 50 Hz servo pulse modulation.</p>
+              </div>
+            </li>
+            <li>
+              <span class="track-badge">Advanced · 60 min</span>
+              <div>
+                <strong>H-Bridge Motor Control &amp; Autonomous Loops</strong>
+                <p>Differential drive kinematics, flyback protection, and obstacle avoidance state machines.</p>
+              </div>
+            </li>
+          </ul>
+
+          <a href="learn.html" class="btn btn-primary">Start Learning Modules</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose ROBOparts -->
+    <section class="section why-section">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-kicker">Built for Engineering Rigor</p>
+            <h2 class="section-title">Why Choose ROBOparts</h2>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <h3>Pin-Accurate Component Data</h3>
+            <p>Every board and module displays real operating voltages, pin functions, and current limits so beginners avoid frying microcontrollers.</p>
+          </div>
+          <div class="why-card">
+            <h3>Unified Software &amp; Hardware Flow</h3>
+            <p>Move directly from browsing a sensor datasheet to wiring it on a virtual breadboard and mounting it onto a robot chassis.</p>
+          </div>
+          <div class="why-card">
+            <h3>Zero Setup Friction</h3>
+            <p>Runs completely in the browser with instant local persistence for your cart, saved circuits, robot geometries, and quiz progress.</p>
+          </div>
+          <div class="why-card">
+            <h3>Hackathon &amp; Lab Ready</h3>
+            <p>Export clear Bill of Materials estimates, verify wiring topologies quickly, and showcase finished student prototypes to peers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="section-kicker">Verified Student &amp; Mentor Feedback</p>
+          <h2 class="section-title">Trusted Across Robotics Workshops</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p class="quote-text">"Before ordering parts for our 24-hour hardware hackathon, our team mapped the Arduino UNO, L298N, and HC-SR04 wiring in Circuit Lab. We cut our physical debugging time from 4 hours to 35 minutes."</p>
+            <footer class="quote-author">
+              <strong>Nikhil Verma</strong>
+              <span>Team Lead, Autonomous Robotics Society · NIT Surathkal</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="quote-text">"Having the exact operating voltage and PWM duty cycle notes right inside the component modal stopped our first-year students from burning out three SG90 servos during lab week."</p>
+            <footer class="quote-author">
+              <strong>Dr. Clara Lindqvist</strong>
+              <span>Embedded Systems Instructor · Mechatronics Department</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card">
+            <p class="quote-text">"The pseudo-3D Robot Builder let me test 4WD vs 2WD layouts and verify component weight and battery draw before cutting our acrylic chassis plates."</p>
+            <footer class="quote-author">
+              <strong>Sofia Alvarez</strong>
+              <span>Undergraduate Mechanical &amp; Robotics Fellow</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta-section">
+      <div class="container final-cta-box">
+        <div class="final-cta-text">
+          <p class="section-kicker">Start Prototyping Today</p>
+          <h2>Ready to wire your next autonomous build?</h2>
+          <p>Launch the virtual Circuit Lab, assemble a custom rover in Robot Builder, or track your progress inside your Student Dashboard.</p>
+        </div>
+        <div class="final-cta-actions">
+          <a href="circuit-lab.html" class="btn btn-primary">Launch Circuit Lab</a>
+          <a href="robot-builder.html" class="btn btn-secondary">Open Robot Builder</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="index.html" class="brand-wordmark">ROBO<span>parts</span></a>
+        <p class="footer-desc">
+          Digital robotics engineering laboratory combining verified component specs, interactive circuit prototyping, pseudo-3D mechanical assembly, and community hardware sharing.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Workspaces</h4>
+        <a href="dashboard.html">Student Dashboard</a>
+        <a href="circuit-lab.html">Virtual Circuit Lab</a>
+        <a href="robot-builder.html">3D Robot Builder</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catalogue &amp; Learn</h4>
+        <a href="components.html">Component Store</a>
+        <a href="learn.html">Robotics Learning Hub</a>
+        <a href="community.html">Community Projects</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Engineering Channels</h4>
+        <a href="community.html">Submit Hardware Build</a>
+        <a href="learn.html#quizSection">Certification Quiz</a>
+        <a href="components.html?category=Microcontrollers">Microcontroller Guide</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 ROBOparts Engineering Lab. Built for students, makers, and robotics teams.</span>
+      <div class="footer-social-links">
+        <a href="community.html">Community Hub</a>
+        <a href="learn.html">Documentation</a>
+        <a href="dashboard.html">My Workspace</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="js/home.js"></script>
+</body>
+</html>

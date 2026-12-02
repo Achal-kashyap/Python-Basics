@@ -143,8 +143,131 @@ numbers = [10, 40, 30, 40]
 # print(10 not in numbers)
 # print(len(numbers))
 
+# marks = [
+#     [80, 75, 90],
+#     [65, 85, 70],
+#     [95, 90, 88]
+# ]
+# for stu in marks:
+#     total = 0
+#     for m in stu:
+#         total+= m
+#     avg = total//len(stu)
+#     print("Average:", avg,"%")
+
+
+# marks = [
+#     [80, 75, 90],
+#     [65, 85, 70],
+#     [95, 90, 88]
+# ]
+
+# for j in range(3):
+#     total = 0
+#     for i in range(3):
+#         total += marks[i][j]
+#     avg = total/3
+#     print("Subject", j+1, "Average:", avg)
+
+
+# matrix = [
+#     [1, 2, 3],
+#     [4,5, 6],
+#     [7,8,9]
+# ]
+# for i in range(3):
+#     for j in range(3):
+#         print(matrix[j][i], end=" ")
+#     print()
+
+
+
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+# result = []
+# for i in range(3):
+#     row = []
+#     for j in range(3):
+#         row.append(matrix[j][i])
+#     result.append(row)
+# for i in result:
+#     print(i)
+
+
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+
+# for j in range(3):
+#     for i in range(3):
+#         if i % 2 == 0:
+#             print(matrix[j][i], end=" ")
+#         else:
+#             print(matrix[2-j][i], end=" ")
+#     print() 
+
+
+ 
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9] 
+# ]
+
+# for i in range(3):
+#     if i % 2 == 0:
+#         for j in range(3):
+#             print(matrix[i][j],end="")
+#     else:
+#         for j in range(2, -1, -1):
+#             print(matrix[i][j],end="")
+#     print()
+
 matrix = [
     [1, 2, 3],
     [4, 5, 6],
     [7, 8, 9]
 ]
+
+for i in range(3):
+    print(matrix[0][i], end=" ")
+for i in range(1, 3):
+    print(matrix[i][2], end=" ")
+for i in range(1, -1, -1):
+    print(matrix[2][i], end=" ")
+print(matrix[1][0], end=" ")
+print(matrix[1][1])
+
+
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+
+top = 0
+bottom = 2
+left = 0
+right = 2
+
+while top <= bottom and left <= right:
+    for i in range(left, right + 1):
+        print(matrix[top][i], end=" ")
+    top += 1
+    for i in range(top, bottom + 1):
+        print(matrix[i][right], end=" ")
+    right -= 1
+    if top <= bottom:
+        for i in range(right, left - 1, -1):
+            print(matrix[bottom][i], end=" ")
+        bottom -= 1
+    if left <= right:
+        for i in range(bottom, top - 1, -1):
+            print(matrix[i][left], end=" ")
+        left += 1
+
