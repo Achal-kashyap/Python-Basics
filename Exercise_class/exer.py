@@ -357,19 +357,19 @@ numbers = [10, 40, 30, 40]
 # print(ans)
 
 
-# str=["flower",
-#      "flow",
-#      "flight"]
-# def longestCommonPrefix(str):
-#     ans=""
-#     for i in range(min(len(s) for s in str)):
-#         for j in range(1,len(str)):
-#             if str[0][i]!=str[j][i]:
-#                 break
-#         else:
-#             ans+=str[0][i]
-#     return ans
-# print(longestCommonPrefix(str))
+str=["flower",
+     "flow",
+     "flight"]
+def longestCommonPrefix(str):
+    ans=""
+    for i in range(min(len(s) for s in str)):
+        for j in range(1,len(str)):
+            if str[0][i]!=str[j][i]:
+                break
+        else:
+            ans+=str[0][i]
+    return ans
+print(longestCommonPrefix(str))
 
 colors = {"red", "blue", "green"}
 # colors.clear()
@@ -388,3 +388,5 @@ print(A|B)
 print(A.union(B))
 print(A&B)
 print(A.intersection(B))
+print(A-B)
+print(A^B)
