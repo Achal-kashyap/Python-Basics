@@ -228,46 +228,163 @@ numbers = [10, 40, 30, 40]
 #             print(matrix[i][j],end="")
 #     print()
 
-matrix = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
 
-for i in range(3):
-    print(matrix[0][i], end=" ")
-for i in range(1, 3):
-    print(matrix[i][2], end=" ")
-for i in range(1, -1, -1):
-    print(matrix[2][i], end=" ")
-print(matrix[1][0], end=" ")
-print(matrix[1][1])
+# for i in range(3):
+#     print(matrix[0][i], end=" ")
+# for i in range(1, 3):
+#     print(matrix[i][2], end=" ")
+# for i in range(1, -1, -1):
+#     print(matrix[2][i], end=" ")
+# print(matrix[1][0], end=" ")
+# print(matrix[1][1])
 
 
-matrix = [
-    [1, 2, 3],
-    [4, 5, 6],
-    [7, 8, 9]
-]
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
 
-top = 0
-bottom = 2
-left = 0
-right = 2
+# top = 0
+# bottom = 2
+# left = 0
+# right = 2
 
-while top <= bottom and left <= right:
-    for i in range(left, right + 1):
-        print(matrix[top][i], end=" ")
-    top += 1
-    for i in range(top, bottom + 1):
-        print(matrix[i][right], end=" ")
-    right -= 1
-    if top <= bottom:
-        for i in range(right, left - 1, -1):
-            print(matrix[bottom][i], end=" ")
-        bottom -= 1
-    if left <= right:
-        for i in range(bottom, top - 1, -1):
-            print(matrix[i][left], end=" ")
-        left += 1
+# while top <= bottom and left <= right:
+#     for i in range(left, right + 1):
+#         print(matrix[top][i], end=" ")
+#     top += 1
+#     for i in range(top, bottom + 1):
+#         print(matrix[i][right], end=" ")
+#     right -= 1
+#     if top <= bottom:
+#         for i in range(right, left - 1, -1):
+#             print(matrix[bottom][i], end=" ")
+#         bottom -= 1
+#     if left <= right:
+#         for i in range(bottom, top - 1, -1):
+#             print(matrix[i][left], end=" ")
+#         left += 1
 
+# def roman(s):
+#     values={
+#         "I":1,
+#         "V":5,
+#         "X":10,
+#         "L": 50,
+#         "C":100,
+#         "D":500,
+#         "M":1000
+#     }
+
+#     total=0
+#     for i in range(len(s)):
+#         if i+1<len(s) and values[s[i]]<values[s[i+1]]:
+#             total-= values[s[i]]
+#         else:
+#             total+=values[s[i]] 
+#     return total
+
+# print(roman("MCCCC"))
+
+
+
+
+# 14. Longest Common Prefix
+# Easy
+# Topics
+# premium lock icon
+# Companies
+# Write a function to find the longest common prefix string amongst an array of strings.
+
+# If there is no common prefix, return an empty string "".
+
+ 
+
+# Example 1:
+
+# Input: strs = ["flower","flow","flight"]
+# Output: "fl"
+# Example 2:
+
+# Input: strs = ["dog","racecar","car"]
+# Output: ""
+# Explanation: There is no common prefix among the input strings.
+ 
+
+# Constraints:
+
+# 1 <= strs.length <= 200
+# 0 <= strs[i].length <= 200
+# strs[i] consists of only lowercase English letters if it is non-empty.
+ 
+# Seen this question in a real interview before?
+# 1/6
+# Yes
+# No
+
+# str=["flower",
+#      "flow",
+#      "flight"]
+# ans=""
+# for j in range(min(len(s) for s in str)):
+#     for i in range(0,len(str)):
+#         if str[0][j]!=str[i][j]:
+#             break
+#     else:
+#         ans+=str[0][j]
+# print(ans)
+
+
+
+
+# str=["flower",
+#      "flow",
+#      "flight"]
+
+# ans=""
+# for i in range(min(len(s) for s in str)):
+#     for j in range(1,len(str)):
+#         if str[0][i]!=str[j][i]:
+#             break
+#     else:
+#         ans+=str[0][i]
+# print(ans)
+
+
+# str=["flower",
+#      "flow",
+#      "flight"]
+# def longestCommonPrefix(str):
+#     ans=""
+#     for i in range(min(len(s) for s in str)):
+#         for j in range(1,len(str)):
+#             if str[0][i]!=str[j][i]:
+#                 break
+#         else:
+#             ans+=str[0][i]
+#     return ans
+# print(longestCommonPrefix(str))
+
+colors = {"red", "blue", "green"}
+# colors.clear()
+print(colors)
+if not colors:
+    print("empty string")
+if len(colors)==0:
+    print("empty")
+if colors==set():
+    print("empty")
+
+print("red" in colors)
+A = {1, 2, 3, 4}
+B = {3, 4, 5}
+print(A|B)
+print(A.union(B))
+print(A&B)
+print(A.intersection(B))
