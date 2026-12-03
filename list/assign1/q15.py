@@ -2,12 +2,10 @@ matrix1 = [
     [1, 2],
     [3, 4]
 ]
-
 matrix2 = [
     [5, 6],
     [7, 8]
 ]
-
 result = []
 for i in range(2):
     row = []
