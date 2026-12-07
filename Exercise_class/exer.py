@@ -433,3 +433,4 @@ for i in fruits:
     else:
         count[i] = 1
 print(count)
+
