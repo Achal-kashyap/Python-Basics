@@ -21,7 +21,6 @@ print(set3)
 set4 = {10, 20, 30, 40}
 if 20 in set4:
     set4.remove(20)
-
 print(set4)
 
 
@@ -106,7 +105,5 @@ print(missing_required_skills)
 a = {1,2,3,4}
 b = {2,3,5}
 c = {3,4,6}
-
 result = a & b | b & c | c & a 
-
 print(result - (a & b & c))

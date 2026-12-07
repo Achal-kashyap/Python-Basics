@@ -391,14 +391,36 @@ numbers = [10, 40, 30, 40]
 # print(A-B)
 # print(A^B)
 
-str=["flower",
-     "flow",
-     "flight"]
-ans=""
-for j in range(min(len(str) for s in str)):
-    for i in range(1,len(str)):
-        if str[0][j]!=str[i][j]:
-            break
-    else:
-        ans+=str[0][j]
-print(ans)
+# str=["flower",
+#      "flow",
+#      "flight"]
+# ans=""
+# for j in range(min(len(str) for s in str)):
+#     for i in range(1,len(str)):
+#         if str[0][j]!=str[i][j]:
+#             break
+#     else:
+#         ans+=str[0][j]
+# print(ans)
+
+# arr = [
+#     {"category": "fashion", "amount": 1000},
+#     {"category": "fashion", "amount": 2000},
+#     {"category": "asdfgh", "amount": 2000}
+# ]
+# total = {}
+# for i in arr:
+#     c= i["category"]
+#     if c in total:
+#         total[c]+=i["amount"]
+#     else:
+#         total[c]=i["amount"]
+# print(total)
+
+
+# student = {"name": "Mina", "age": 21, "city": "Pune"}
+# student.update({"course":["python",{"marks": 98}]})
+# print(student["course"][1]["marks"])
+
+person={1:"hello",True:"hey",False:"hii",0:"There","Greetings":"Morning"}
+print(person)
