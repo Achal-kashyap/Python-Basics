@@ -422,5 +422,14 @@ numbers = [10, 40, 30, 40]
 # student.update({"course":["python",{"marks": 98}]})
 # print(student["course"][1]["marks"])
 
-person={1:"hello",True:"hey",False:"hii",0:"There","Greetings":"Morning"}
-print(person)
+# person={1:"hello",True:"hey",False:"hii",0:"There","Greetings":"Morning"}
+# print(person)
+
+fruits = ["apple","pear","apple","mango","pear","apple"]
+count = {}
+for i in fruits:
+    if i in count:
+        count[i] += 1
+    else:
+        count[i] = 1
+print(count)
