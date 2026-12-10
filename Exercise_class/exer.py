@@ -115,7 +115,7 @@
 # import calendar
 # print(calendar.month(2026, 11))
 
-numbers = [10, 40, 30, 40]
+# numbers = [10, 40, 30, 40]
 # numbers.append(50)
 # print(numbers)
 # numbers.insert(0,5)
@@ -421,16 +421,268 @@ numbers = [10, 40, 30, 40]
 # student = {"name": "Mina", "age": 21, "city": "Pune"}
 # student.update({"course":["python",{"marks": 98}]})
 # print(student["course"][1]["marks"])
-
 # person={1:"hello",True:"hey",False:"hii",0:"There","Greetings":"Morning"}
-# print(person)
+# # print(person)
+# fruits = ["apple","pear","apple","mango","pear","apple"]
+# count = {}
+# for i in fruits:
+#     if i in count:
+#         count[i] += 1
+#     else:
+#         count[i] = 1
+# print(count)app
 
-fruits = ["apple","pear","apple","mango","pear","apple"]
-count = {}
-for i in fruits:
-    if i in count:
-        count[i] += 1
-    else:
-        count[i] = 1
-print(count)
 
+# print(student.get("grade"))
+# print(student.get("grade", "Not given"))
+# student.update({"age": 23, "course": "Python"})
+# # print(student)
+# # age = student.pop("age")
+# # del student["city"]
+# print(student)
+# last=student.popitem()
+# print(last)
+# print(student)
+# del student["age"]
+# print(student)
+# student.clear()
+# print(student)
+
+# for key in student:
+#     print(key)
+
+# for value in student.values():
+#     print(value)
+
+# for key, value in student.items():
+#     print(key, value)
+
+
+
+# fruits={}
+# n = int(input("fruit count"))
+# for i in range(n):
+#     fruit = input("Enter fruit names")
+#     if fruit in fruits:
+#         fruits[fruit]+=1
+#     else:
+#         fruits[fruit]=1
+# print(fruits)
+
+# s = "batman superman"
+# d = {}
+# for i in s:
+#     if i in d:
+#         d[i] += 1
+#     else:
+#         d[i] = 1
+# print(d)
+
+# s = "batman superman"
+# d = {}
+# for i in s:
+#     if i in d:
+#         d[i] += 1
+#     else:
+#         d[i] = 1
+# print(d)
+
+
+# d = {}
+# for i in range(26):
+#     d[chr(97+i)] = i+1
+# print(d)
+
+# s = "achal"
+# alpha = "abcdefghijklmnopqrstuvwxyz"
+# d = {}
+# for i in s:
+#     if i == " ":
+#         continue
+#     d[i]=alpha.index(i)+1
+# print(d)
+
+
+# s1="listen"
+# s2="silent"
+# d1=dict()
+# d2={}
+# for i in s1:
+#     if i in d1:
+#         d1[i]+=1
+#     else:
+#         d1[i]=1
+# for i in s2:
+#     if i in d2:
+#         d2[i]+=1
+#     else:
+#         d2[i]=1
+# if d1==d2:
+#     print("Anagram")
+# else:
+#     print("NAAAAAAAAAh")
+
+
+# sales = [
+#     {"category": "Electronics", "amount": 5000},
+#     {"category": "Fashion", "amount": 2000},
+#     {"category": "Electronics", "amount": 3000},
+#     {"category": "Fashion", "amount": 4000},
+#     {"category": "Food", "amount": 1000}
+# ]
+# result = {}
+# for i in sales:
+#     c = i["category"]
+#     a = i["amount"]
+#     if c in result:
+#         result[c] = result[c] + a
+#     else:
+#         result[c] = a
+# print(result)
+
+# class Solution:
+#     def mergeTwoLists(self, list1, list2):
+#         dummy = ListNode(-1)
+#         temp = dummy
+#         while list1 and list2:
+#             if list1.val < list2.val:
+#                 temp.next = list1
+#                 list1 = list1.next
+#             else:
+#                 temp.next = list2
+#                 list2 = list2.next
+#             temp = temp.next
+#         if list1:
+#             temp.next = list1
+#         else:
+#             temp.next = list2
+#         return dummy.next
+
+
+# list1 = [1, 2, 4]
+# list2 = [1, 3, 4]
+# result = []
+# i = 0
+# j = 0
+# while i < len(list1) and j < len(list2):
+#     if list1[i] < list2[j]:
+#         result.append(list1[i])
+#         i += 1
+#     else:
+#         result.append(list2[j])
+#         j += 1
+# while i < len(list1):
+#     result.append(list1[i])
+#     i += 1
+# while j < len(list2):
+#     result.append(list2[j])
+#     j += 1
+# print(result)
+
+
+
+# // 21. Merge Two Sorted Lists
+# // You are given the heads of two sorted linked lists list1 and list2.
+# // Merge the two lists into one sorted list. The merged list must contain all the original nodes, with their links rearranged so that the values are in non-decreasing order.
+# // Return the head of the merged linked list.
+# // Example 1:
+# // Input: list1 = [1,2,4], list2 = [1,3,4]
+# // Output: [1,1,2,3,4,4]
+# // Example 2:
+# // Input: list1 = [], list2 = []
+# // Output: []
+# // Example 3:
+# // Input: list1 = [], list2 = [0]
+# // Output: [0]
+# // Constraints:
+# // The number of nodes in both lists is in the range [0, 50].
+# // -100 <= Node.val <= 100
+# // Both list1 and list2 are sorted in non-decreasing order.
+ 
+# list1 = [1,2,4]
+# list2 = [1,3,4]
+# result=[]
+# i=0
+# j=0
+# while i<len(list1) and j<len(list2):
+#     if list1[i] <list2[j]:
+#         result.append(list1[i])
+#         i+=1
+#     else:
+#         result.append(list2[j])
+#         j+=1
+# while i<len(list1):
+#     result.append(list1[i])
+#     i+=1
+# while i<len(list2):
+#     result.append(list2[j])
+#     j+=1
+# print(result)
+
+
+
+# 26. Remove Duplicates from Sorted Array
+# You are given an integer array nums sorted in non-decreasing order. Let k be the number of distinct elements in nums.
+# Your task is to:
+# Modify nums in-place so that its first k elements contain each distinct value exactly once, in sorted order.
+# Return k.
+# Only the first k elements of nums are checked. The remaining elements can have any value, and you do not need to change the length of the array.
+# Custom Judge:
+# The judge will test your solution with the following code:
+# int[] nums = [...]; // Input array
+# int[] expectedNums = [...]; // The expected answer with correct length
+# int k = removeDuplicates(nums); // Calls your implementation
+# assert k == expectedNums.length;
+# for (int i = 0; i < k; i++) {
+#     assert nums[i] == expectedNums[i];
+# }
+# If all assertions pass, then your solution will be accepted.
+# Example 1:
+# Input: nums = [1,1,2]
+# Output: 2, nums = [1,2,_]
+# Explanation: Your function should return k = 2, with the first two elements of nums being 1 and 2 respectively.
+# It does not matter what you leave beyond the returned k (hence they are underscores).
+# Example 2:
+# Input: nums = [0,0,1,1,1,2,2,3,3,4]
+# Output: 5, nums = [0,1,2,3,4,_,_,_,_,_]
+# Explanation: Your function should return k = 5, with the first five elements of nums being 0, 1, 2, 3, and 4 respectively.
+# It does not matter what you leave beyond the returned k (hence they are underscores).
+# Constraints: 
+# 1 <= nums.length <= 3 * 104
+# -100 <= nums[i] <= 100
+# nums is sorted in non-decreasing order.
+
+
+# nums = [0,0,1,1,1,2,2,3,3,4]
+# k=1
+# for i in range(1,len(nums)):
+#     if nums[i]!=nums[k-1]:
+#         nums[k]=nums[i]
+#         k+=1
+# print(nums[:k])
+# print(k)
+
+
+# nums = [0,0,1,1,1,2,2,3,3,4]
+# new=[]
+# k=0
+# for i in nums:
+#     if i not in new:
+#         new.append(i)
+#         k+=1
+# print(new)
+# print(k)
+
+
+
+# class Solution:
+#     def sort(self, nums):
+#         new = []
+#         k = 0
+#         for i in nums:
+#             if i not in new:
+#                 new.append(i)
+#                 k += 1
+#         return k, new
+# obj = Solution()
+# print(obj.sort([0,0,1,1,1,2,2,3,3,4]))

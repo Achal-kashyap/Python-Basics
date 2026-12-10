@@ -1,32 +1,32 @@
-# def addition(a,b):
-#     a=int(input("enter ur first number"))
-#     b=int(input("enter ur second number"))
-#     return a+b
-# print(addition(5,5))
+def addition(a,b):
+    a=int(input("enter ur first number"))
+    b=int(input("enter ur second number"))
+    return a+b
+print(addition(5,5))
 
-# def sub(a,b):
-#     a=int(input("enter ur first number"))
-#     b=int(input("enter ur second number"))
-#     return a-b
-# print(sub(5,5))
+def sub(a,b):
+    a=int(input("enter ur first number"))
+    b=int(input("enter ur second number"))
+    return a-b
+print(sub(5,5))
 
-# def mul(a,b):
-#     a=int(input("enter ur first number"))
-#     b=int(input("enter ur second number"))
-#     return a*b
-# print(mul(5,5))
+def mul(a,b):
+    a=int(input("enter ur first number"))
+    b=int(input("enter ur second number"))
+    return a*b
+print(mul(5,5))
 
-# def div(a,b):
-#     a=int(input("enter ur first number"))
-#     b=int(input("enter ur second number"))
-#     return a/b
-# print(div(5,5))
+def div(a,b):
+    a=int(input("enter ur first number"))
+    b=int(input("enter ur second number"))
+    return a/b
+print(div(5,5))
 
-# def floor(a,b):
-#     a=int(input("enter ur first number"))
-#     b=int(input("enter ur second number"))
-#     return a//b
-# print(floor(5,5))
+def floor(a,b):
+    a=int(input("enter ur first number"))
+    b=int(input("enter ur second number"))
+    return a//b
+print(floor(5,5))
 
 
 # def loop(n):
