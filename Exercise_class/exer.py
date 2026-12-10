@@ -686,3 +686,23 @@
 #         return k, new
 # obj = Solution()
 # print(obj.sort([0,0,1,1,1,2,2,3,3,4]))
+
+
+
+# data = {'Sales': ['Asha', 'Ravi'], 'Tech': ['Mina', 'Ravi']} 
+# employees = []
+# for dept in data:
+#     for emp in data[dept]:
+#         employees.append([emp, dept])
+# employees.sort()
+# i = 0
+# while i < len(employees):
+#     name = employees[i][0]
+#     departments = []
+#     while i < len(employees) and employees[i][0] == name:
+#         departments.append(employees[i][1])
+#         i += 1
+#     print(name + ": " + ", ".join(departments))
+
+
+
