@@ -1,0 +1,3 @@
+file=open("color.txt","r",encoding="utf-8")
+print(file.readlines())
+file.close
