@@ -1,3 +1,18 @@
-hiis
-dsggwra
-sdgsgds 
+freq = {0: 1}
+total = 0
+count = 0
+
+for i in nums:
+    total += i
+
+    rem = total - k
+
+    if rem in freq:
+        count += freq[rem]
+
+    if total in freq:
+        freq[total] += 1
+    else:
+        freq[total] = 1
+
+print(count)
