@@ -1,15 +1,19 @@
-# 2. Convert JSON to CSV
-# Problem statement: Read employees.json and create employees.csv with the columns id,name,department in that order. Preserve the order of records and include the header even for an empty JSON list.
 
-import json
 import csv
+import json
 
-with open("employee.json","r") as file:
-    data=json.load(file)
+students = []
 
-with open("employee.csv","w",newline="") as file:
-    writer=csv.writer(file)
+with open("student.csv", "r") as file:
+    data = csv.reader(file)
+    next(data)
 
-    writer.writerow(["id","name","department"])
     for row in data:
-        writer.writerow([row['id'],row['name'],row['department']])
+        student = {
+            "name": row[0],
+            "marks": int(row[1])
+        }
+        students.append(student)
+
+with open("students.json", "w") as file:
+    json.dump(students, file, indent=4)
