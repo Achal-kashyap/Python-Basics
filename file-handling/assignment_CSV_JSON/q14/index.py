@@ -20,6 +20,6 @@ with open("report.csv", "w", newline="") as file:
         if all(mark >= 40 for mark in marks):
             result = "Pass"
         else:
-            result = "Fail"
+            result ="Fail"
 
         writer.writerow([name, total,average, result])

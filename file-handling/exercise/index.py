@@ -266,15 +266,57 @@
 #     json.dump(student, file, indent=4, ensure_ascii=False)
 
 
-import json
-with open('student.json', 'r', encoding='utf-8') as file:
-    students = json.load(file)
-print(students[0]['name'])
-for student in students:
-    if student['marks'] >= 80:
-        print(student['name'], student['marks'])
+# import json
+# with open('student.json', 'r', encoding='utf-8') as file:
+#     students = json.load(file)
+# print(students[0]['name'])
+# for student in students:
+#     if student['marks'] >= 80:
+#         print(student['name'], student['marks'])
         
-student.append({'name': 'Priya', 'marks': 85})
+# student.append({'name': 'Priya', 'marks': 85})
 
-with open('students.json', 'w', encoding='utf-8') as file:
-    json.dump(students, file, indent=4)
+# with open('students.json', 'w', encoding='utf-8') as file:
+#     json.dump(students, file, indent=4)
+
+
+# try:
+#     a = int(input("Enter first number: "))
+#     b = int(input("Enter second number: "))
+#     print(a / b)
+# except Exception as error:
+#     print("Error: ",error)
+# else:
+#     print(a/b)
+# print("program completed")
+
+
+# try:
+#     with open("students.txt", "r", encoding="utf-8") as file:
+#         print(file.read())
+# except FileNotFoundError:
+#     print("Student file not found")
+
+
+# try:
+#     number = int(input("Enter a number: "))
+#     result = 100 / number
+# except ValueError:
+#     print("Invalid input")
+# except ZeroDivisionError:
+#     print("Cannot divide by zero")
+# else:
+#     print("Result:", result)
+# finally:
+#     print("Finished")
+
+def validate_marks(marks):
+    if marks < 0 or marks > 100:
+        raise ValueError("Marks must be between 0 and 100")
+    return marks
+
+try:
+    marks = int(input("Enter marks: "))
+    print(validate_marks(marks))
+except ValueError as error:
+    print(error)
